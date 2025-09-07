@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My coffe shop-the premium coffee</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav id="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <i class="fa-solid fa-mug-saucer"></i>
+          mycoffeeshop
+          <i class="fas fa-bars hamburger" onclick="toggleMenu()"></i>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Product</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Welcome to My Coffee Shop</h1>
+        <p>The best coffee in town</p>
+        <a href="#menu" class="btn">Explore Our coffee</a>
+      </div>
+    </section>
+    <section class="about fade-in visible" id="about">
+      <div class="container">
+        <h2 class="section-title">Our story</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <h3>Making with our passion</h3>
+            <p>
+              At My Coffee Shop, we believe that coffee is more than just a
+              beverage; it's an experience. Our journey began with a simple
+              passion for crafting the perfect cup of coffee. We source our
+              beans from the finest coffee-growing regions around the world,
+              ensuring that each cup is rich in flavor and aroma. Our skilled
+              baristas are dedicated to the art of coffee-making, using
+              traditional methods combined with modern techniques to create
+              unique blends and flavors. Whether you're a coffee connoisseur or
+              just looking for a cozy place to relax, My Coffee Shop is the
+              perfect destination for all your coffee needs.
+            </p>
+          </div>
+            <div class="about-image">
+                <img src="image.png" alt="Coffee Shop">
+        </div>
+      </div>
+    </section>
+   <section class="stats fade-in visible">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-globe"></i></div>
+                    <div class="stat-number">0</div>
+                    <div>Countries</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-fire"></i></div>
+                    <div class="stat-number">0</div>
+                    <div>Cups Served</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number">0</div>
+                    <div>Happy Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-award"></i></div>
+                    <div class="stat-number">0</div>
+                    <div>Awards Won</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="feature fade-in visible">
+      <div class="container">
+        <div class="section-title">Why choose us</div>
+        <div class="features-grid">
+          <div class="features-card">
+            <div class="features-icon"><i class="fas fa-leaf"></i></div>
+            <h3>Sustainable Sourcing</h3>
+            <p>
+              We are committed to sourcing our coffee beans from sustainable and
+              ethical farms, ensuring fair trade practices and environmental
+              responsibility.
+            </p>
+          </div>
+          <div class="features-card">
+            <div class="features-icon"><i class="fas fa-truck"></i></div>
+            <h3>Delivery Service</h3>
+            <p>
+              Enjoy the convenience of our fast and reliable delivery service,
+              bringing your favorite coffee right to your doorstep.
+            </p>
+          </div>
+          <div class="features-card">
+            <div class="features-icon"><i class="fas fa-parking"></i></div>
+            <h3>Parking availablity</h3>
+            <p>
+              We offer ample parking space for our customers, making it easy and
+              convenient to visit us without any hassle.   
+            </p>
+          </div>
+          <div class="features-card">
+            <div class="features-icon"><i class="fas fa-cookie"></i></div>
+            <h3>Free cookies</h3>
+            <p>
+              Enjoy a complimentary cookie with every coffee purchase, adding a
+              sweet touch to your coffee experience.
+            </p>
+          </div>
+          <div class="features-card">
+            <div class="features-icon"><i class="fas fa-music"></i></div>
+            <h3>Enjoy music</h3>
+            <p>
+              Relax and unwind with our curated selection of music, creating the
+              perfect ambiance for your coffee moments.
+            </p>
+          </div>
+          <div class="features-card">
+            <div class="features-icon"><i class="fas fa-building"></i></div>
+            <h3>environmental Friendly</h3>
+            <p>
+              We prioritize eco-friendly practices in our operations, from using
+              biodegradable cups to minimizing waste, to reduce our carbon
+              footprint.
+            </p>
+          </div>
+          
+          
+        </div>
+      </div>
+
+    </section>
+   <section class="products fade-in visible" id="products">
+  <div class="container">
+    <h2 class="section-title">Our Products</h2>
+    <div class="products-grid">
+      
+      <!-- Product 1 -->
+      <div class="product-card">
+        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=80')"></div>
+        <div class="product-content">
+          <h3>Morning Roast</h3>
+          <p>Bright blend with citrus and chocolate notes.</p>
+          <div class="price">$18.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1000&q=80')"></div>
+        <div class="product-content">
+          <h3>Evening Blend</h3>
+          <p>Smooth with vanilla and caramel hints.</p>
+          <div class="price">$22.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=1000&q=80')"></div>
+        <div class="product-content">
+          <h3>Espresso Supreme</h3>
+          <p>Bold and intense with rich crema.</p>
+          <div class="price">$24.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1511920170033-f8396924c348?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=nathan-dumlao-Y3AqmbmtLQI-unsplash.jpg')"></div>
+        <div class="product-content">
+          <h3>Classic Latte
+</h3>
+          <p>Bold and intense with rich crema.</p>
+          <div class="price">$24.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=demi-deherrera-L-sm1B4L1Ns-unsplash.jpg')"></div>
+        <div class="product-content">
+          <h3>Cappuccino</h3>
+          <p>Classic Italian coffee with steamed milk and foam</p>
+          <div class="price">$24.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+       <div class="product-card">
+        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=fahmi-fakhrudin-nzyzAUsbV0M-unsplash.jpg')"></div>
+        <div class="product-content">
+          <h3>Classic Latte
+</h3>
+          <p>Bold and intense with rich crema.</p>
+          <div class="price">$24.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+       <div class="product-card">
+        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1559496417-e7f25cb247f3?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=jarek-ceborski-IhqDpFz7I8Q-unsplash.jpg')"></div>
+        <div class="product-content">
+          <h3>Mocha Delight</h3>
+          <p>Bold and intense with rich crema.</p>
+          <div class="price">$24.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+       <div class="product-card">
+        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1506619216599-9d16d0903dfd?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=jakub-dziubak-XtUd5SiX464-unsplash.jpg')"></div>
+        <div class="product-content">
+          <h3>Caramel Macchiato
+</h3>
+          <p>Bold and intense with rich crema.</p>
+          <div class="price">$24.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+       <div class="product-card">
+        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1494314671902-399b18174975?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=brigitte-tohm-yRH0JI2S2KA-unsplash.jpg')"></div>
+        <div class="product-content">
+          <h3>Hazelnut Brew
+</h3>
+          <p>Bold and intense with rich crema.</p>
+          <div class="price">$24.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="gallery fade-in visible" id="gallery">
+  <div class="container">
+    <h2 class="section-title">coffee moments</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=nathan-dumlao-6VhPY27jdps-unsplash.jpg')"></div>
+      <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1514066558159-fc8c737ef259?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&dl=nathan-dumlao-2z3MOB3kfJU-unsplash.jpg')"></div>
+      <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=80')"></div>
+    </div>
+  </div>
+</section>
+<section class="contact fade-in visible" id="contact">
+  <div class="container">
+    <h3 class="section-title">Get in touch</h3>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Visit our Coffee shop</h3>
+      <p>At My Coffee Shop, every cup tells a story. We carefully select premium beans from sustainable farms, ensuring each brew is rich in flavor and crafted with passion. Whether you’re starting your morning or winding down in the evening, our cozy atmosphere and friendly service make every visit memorable. Discover your favorite blend and enjoy the perfect coffee experience with us.
+     </p>
+      <h3><u>Contact us</u></h3>
+       <p>Phone no:98745612 <br> E mail:mycofee@gmail.com</p>
+
+  </div>
+  <form action="" class="contact-form" onsubmit="SubmitForm(event)">
+      <label for="name">Enter your name:</label>
+    <input type="text" placeholder="Enter your name" required>
+    <label for="Email id">Enter your email:</label>
+    <input type="text" id="E mail" placeholder="Enter your mail id" required>
+          <label for="name">Message:</label>
+          <textarea rows="5" placeholder="Your message" required></textarea>
+          <button type="submit" class="Submit-btn">Send message</button>
+  </form>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>About my coffee shop</h4>
+      <p>At My Coffee Shop, we are passionate about delivering the finest coffee experience to our customers. Every cup is crafted from carefully selected beans, roasted to perfection and brewed with expertise. Whether you prefer a classic espresso, a creamy latte, or a bold blend, our menu offers something for every coffee lover. Relax in our welcoming atmosphere and enjoy friendly service as you savor your favorite drink.
+</p>
+    </div>
+    <div class="footer-section">
+      <h4>Quick link</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Product</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+  <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+  </div>
+  <p>&copy; 2025 My coffee Shop</p>
+</footer>
+<script src="script.js"></script>
+  </body>
+</html>
